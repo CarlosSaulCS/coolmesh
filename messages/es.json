@@ -1,0 +1,529 @@
+{
+  "navbar": {
+    "technology": "Tecnología",
+    "partners": "Partners",
+    "blog": "Blog",
+    "preorder": "Preordenar"
+  },
+  "home": {
+    "hero": {
+      "badge": "Tecnología Solar Sustentable",
+      "title": "Aire fresco con el sol",
+      "subtitle": "Enfriador evaporativo de ventana asistido por energía solar. Hasta 5-8°C de descenso con solo 0-10W de consumo.",
+      "cta": "Reservar ahora",
+      "learn_more": "Cómo funciona",
+      "features": {
+        "water_consumption": {
+          "title": "Bajo consumo de agua",
+          "subtitle": "0.3-1.0 L/h solamente"
+        },
+        "maintenance": {
+          "title": "Mantenimiento sencillo",
+          "subtitle": "Cartucho lavable"
+        }
+      },
+      "stats": {
+        "ideal_environment": "Ambiente ideal",
+        "fresh_air": "Aire fresco continuo"
+      }
+    },
+    "features": {
+      "title": "¿Por qué elegir CoolMesh?",
+      "subtitle": "Tecnología innovadora diseñada para climas secos y semi-áridos",
+      "items": {
+        "energy": {
+          "title": "Ultra-bajo consumo",
+          "desc": "0-10W vs 700-1200W de un A/A portátil.",
+          "stats": "95% menos energía"
+        },
+        "climate": {
+          "title": "Clima mixto/seco",
+          "desc": "5-8°C en Puebla típico; más en clima seco.",
+          "stats": "Hasta -8°C"
+        },
+        "maintenance": {
+          "title": "Fácil de mantener",
+          "desc": "Cartucho lavable/reemplazable, limpieza en minutos.",
+          "stats": "5 min limpieza"
+        }
+      },
+      "additional_benefits": {
+        "title": "Ventajas adicionales",
+        "items": {
+          "ventilation": "Ventilación cruzada optimizada",
+          "no_leaks": "Sistema de goteo sin fugas",
+          "solar_panel": "Panel solar integrado",
+          "ecological": "100% ecológico y sustentable"
+        }
+      }
+    },
+    "home_section": {
+      "title": "CoolMesh en tu hogar",
+      "subtitle": "Disfruta de un ambiente fresco y confortable con tecnología sustentable",
+      "benefits": {
+        "renewable_energy": {
+          "title": "Energía 100% renovable",
+          "desc": "Panel solar integrado que aprovecha la abundante energía solar para funcionar completamente autónomo."
+        },
+        "water_efficiency": {
+          "title": "Uso eficiente del agua",
+          "desc": "Sistema de goteo que usa solo 0.3-1.0 L/h, reciclando y optimizando cada gota."
+        },
+        "air_circulation": {
+          "title": "Circulación natural del aire",
+          "desc": "Efecto Venturi que crea circulación continua sin ruidos molestos ni consumo excesivo."
+        },
+        "safe_installation": {
+          "title": "Instalación segura",
+          "desc": "Diseño específico para ventanas mexicanas con mosquitera integrada y montaje sencillo."
+        }
+      },
+      "guarantee": {
+        "title": "Perfecto para el clima de Puebla",
+        "desc": "Diseñado específicamente para las condiciones climáticas de Puebla: seco en invierno, húmedo en verano. Funciona excelente todo el año proporcionando enfriamiento en temporada seca y ventilación mejorada en época húmeda."
+      }
+    },
+    "how_it_works": {
+      "badge": "Tecnología Patentada CoolMesh",
+      "title": "Revolucionando el",
+      "title_highlight": "Enfriamiento Solar",
+      "subtitle": "Sistema inteligente de enfriamiento evaporativo con energía solar, diseñado específicamente para maximizar el confort en diversos climas.",
+      "diagram_alt": "Diagrama Conceptual CoolMesh - Sistema avanzado con efecto Venturi y ecosistema natural",
+      "indicators": {
+        "solar_panel": {
+          "title": "Panel Solar 20W",
+          "subtitle": "Energía limpia constante"
+        },
+        "fresh_air": {
+          "title": "Aire Fresco -12°C",
+          "subtitle": "350 m³/h de flujo"
+        }
+      },
+      "engineering": {
+        "title": "Ingeniería de Precisión",
+        "title_highlight": "Global",
+        "subtitle": "Arquitectura modular inteligente: mosquitera de aleación aeroespacial + núcleo evaporativo de celulosa honeycomb + sistema de distribución microfluídica controlada por sensores.",
+        "steps": {
+          "solar_capture": {
+            "title": "Captación Solar Inteligente",
+            "desc": "Panel monocristalino 20W con MPPT integrado alimenta ventilador EC brushless de 12V con control de velocidad adaptativo según temperatura ambiente",
+            "stats": "Eficiencia 22% • 12V DC • Ultra-silencioso <25dB"
+          },
+          "hydraulic_system": {
+            "title": "Sistema Hidráulico Avanzado",
+            "desc": "Distribución por microgoteo controlado con sensores de humedad relativa, presión diferencial y sistema de retorno de condensado con filtración",
+            "stats": "0.3-1.0 L/h • Autoregulado • pH balanceado"
+          },
+          "thermodynamic_cooling": {
+            "title": "Enfriamiento Termodinámico",
+            "desc": "Núcleo de celulosa honeycomb 100mm con área de contacto expandida, efecto Venturi optimizado y recuperación de calor latente del 85%",
+            "stats": "85% Eficiencia • -8 a -15°C • 350 m³/h"
+          }
+        }
+      },
+      "specifications": {
+        "title": "Especificaciones Técnicas Avanzadas",
+        "subtitle": "Rendimiento optimizado para condiciones climáticas mexicanas",
+        "items": {
+          "cooling": {
+            "title": "Enfriamiento",
+            "value": "8-15°C",
+            "desc": "Reducción térmica garantizada",
+            "metric": "ΔT máximo según humedad relativa"
+          },
+          "solar_power": {
+            "title": "Potencia Solar",
+            "value": "≤20W",
+            "desc": "Consumo energético total",
+            "metric": "Panel monocristalino 22% eficiencia"
+          },
+          "air_flow": {
+            "title": "Flujo de Aire",
+            "value": "350 m³/h",
+            "desc": "Ventilación continua optimizada",
+            "metric": "Ventilador EC brushless variable"
+          },
+          "water_consumption": {
+            "title": "Consumo Hídrico",
+            "value": "0.3-1.0L/h",
+            "desc": "Adaptativo según clima",
+            "metric": "Sistema de recirculación integrado"
+          }
+        }
+      },
+      "climate_adaptation": {
+        "title": "Inteligencia Climática Adaptativa Universal",
+        "dry_climate": {
+          "title": "Clima Seco (Puebla, CDMX, Guadalajara)",
+          "performance": "Rendimiento Óptimo:",
+          "desc": "8-15°C de enfriamiento evaporativo directo",
+          "efficiency": "Humedad relativa <60% - Eficiencia del sistema 85-95%"
+        },
+        "humid_climate": {
+          "title": "Clima Húmedo (Veracruz, Cancún, Mérida)",
+          "performance": "Ventilación Inteligente:",
+          "desc": "Confort térmico por flujo de aire continuo",
+          "efficiency": "Humedad relativa >70% - Enfriamiento sensible limitado, ventilación mejorada 100%"
+        }
+      }
+    },
+    "preorder": {
+      "pricing": {
+        "title": "Precios de lanzamiento",
+        "solar_model": {
+          "name": "CoolMesh Solar (B)",
+          "desc": "Panel solar integrado",
+          "price": "$2,990",
+          "range": "a $3,990 MXN"
+        },
+        "pluggable_model": {
+          "name": "CoolMesh Enchufable (C)",
+          "desc": "Conectar a corriente 12V",
+          "price": "$2,290",
+          "range": "a $3,190 MXN"
+        }
+      },
+      "newsletter": {
+        "title": "Mantente informado",
+        "desc": "Recibe actualizaciones sobre el desarrollo y fecha de lanzamiento."
+      },
+      "benefits": {
+        "title": "Beneficios de reserva temprana",
+        "items": {
+          "0": "Precio preferencial de lanzamiento",
+          "1": "Entrega prioritaria en Puebla",
+          "2": "Soporte técnico especializado",
+          "3": "Garantía extendida de 2 años"
+        }
+      }
+    },
+    "contact": {
+      "title": "¿Tienes preguntas?",
+      "subtitle": "Nuestro equipo está aquí para ayudarte",
+      "support_info": {
+        "technical": {
+          "title": "Soporte Técnico",
+          "desc": "Ayuda especializada para CoolMesh"
+        },
+        "response": {
+          "title": "Respuesta Rápida",
+          "desc": "Contestamos en menos de 24 horas"
+        },
+        "location": {
+          "title": "Puebla, México",
+          "desc": "Servicio local especializado"
+        }
+      }
+    }
+  },
+  "Common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "close": "Cerrar",
+    "readMore": "Leer más",
+    "learnMore": "Aprender más",
+    "contactNow": "Contactar Ahora",
+    "getStarted": "Comenzar",
+    "viewProduct": "Ver Producto"
+  },
+  "Navigation": {
+    "home": "Inicio",
+    "technology": "Tecnología",
+    "partners": "Partners",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "preorder": "Preordenar Ahora"
+  },
+  "Hero": {
+    "headline": "Enfriamiento Solar Inteligente para tu Hogar",
+    "subheadline": "CoolMesh combina energía solar con tecnología evaporativa avanzada para reducir la temperatura de tu hogar hasta 15°C con zero emisiones y 90% menos consumo energético.",
+    "cta": "Preordenar Ahora",
+    "learnMore": "Conocer Más",
+    "watchDemo": "Ver Demo",
+    "features": {
+      "solarPowered": "100% Solar",
+      "energySaving": "90% Ahorro",
+      "easyInstall": "Fácil Instalación",
+      "zeroEmissions": "Zero Emisiones"
+    }
+  },
+  "Features": {
+    "title": "¿Por qué elegir CoolMesh?",
+    "subtitle": "Tecnología probada que combina sustentabilidad con máximo rendimiento",
+    "solarPowered": {
+      "title": "100% Energía Solar",
+      "description": "Panel monocristalino de 20W que funciona incluso en días nublados"
+    },
+    "energyEfficient": {
+      "title": "Ultra Eficiente",
+      "description": "Consume hasta 90% menos energía que aires acondicionados tradicionales"
+    },
+    "easyInstallation": {
+      "title": "Instalación Simple",
+      "description": "Se monta en cualquier ventana estándar en menos de 30 minutos"
+    },
+    "smartTechnology": {
+      "title": "Tecnología Inteligente",
+      "description": "Sensores automáticos ajustan el flujo de aire según la temperatura"
+    },
+    "zeroMaintenance": {
+      "title": "Mantenimiento Mínimo",
+      "description": "Solo requiere limpieza semanal del cartucho evaporativo"
+    },
+    "quietOperation": {
+      "title": "Operación Silenciosa",
+      "description": "Menos de 35dB, más silencioso que un susurro"
+    }
+  },
+  "TechnologyHero": {
+    "title": "Tecnología CoolMesh",
+    "subtitle": "Adaptable a Cualquier Clima",
+    "description": "Descubre cómo nuestra innovadora tecnología de enfriamiento evaporativo solar está transformando hogares alrededor del mundo con eficiencia energética sin precedentes."
+  },
+  "ClimateSection": {
+    "title": "Optimizado para Diversos Climas",
+    "subtitle": "CoolMesh se adapta perfectamente a diferentes condiciones climáticas globales",
+    "climates": {
+      "mediterranean": {
+        "title": "Mediterráneo",
+        "temp": "25-35°C",
+        "humidity": "40-60%",
+        "cooling": "12-15°C enfriamiento",
+        "efficiency": "Eficiencia: 95%"
+      },
+      "continental": {
+        "title": "Continental",
+        "temp": "20-32°C", 
+        "humidity": "35-55%",
+        "cooling": "10-13°C enfriamiento",
+        "efficiency": "Eficiencia: 90%"
+      },
+      "desert": {
+        "title": "Desértico",
+        "temp": "30-45°C",
+        "humidity": "15-35%",
+        "cooling": "15-18°C enfriamiento", 
+        "efficiency": "Eficiencia: 98%"
+      },
+      "temperate": {
+        "title": "Templado",
+        "temp": "18-28°C",
+        "humidity": "45-65%",
+        "cooling": "8-12°C enfriamiento",
+        "efficiency": "Eficiencia: 85%"
+      }
+    }
+  },
+  "TechProcess": {
+    "title": "Proceso de Enfriamiento Inteligente",
+    "steps": {
+      "solarCapture": {
+        "title": "Captación Solar",
+        "description": "Panel monocristalino de alta eficiencia convierte luz solar en energía limpia"
+      },
+      "waterDistribution": {
+        "title": "Distribución de Agua", 
+        "description": "Sistema de microgoteo controlado mantiene húmedo el medio evaporativo"
+      },
+      "heatExchange": {
+        "title": "Intercambio Térmico",
+        "description": "El aire caliente pasa por el medio húmedo, cediendo calor para evaporar agua"
+      },
+      "coolAir": {
+        "title": "Aire Fresco",
+        "description": "Aire enfriado hasta 15°C se distribuye por la habitación con ventilación inteligente"
+      }
+    }
+  },
+  "Specifications": {
+    "title": "Especificaciones Técnicas",
+    "dimensions": {
+      "title": "Dimensiones",
+      "width": "Ancho: 350mm",
+      "height": "Alto: 220mm", 
+      "depth": "Fondo: 160mm",
+      "weight": "Peso: 2.8kg"
+    },
+    "performance": {
+      "title": "Rendimiento",
+      "cooling": "Enfriamiento: hasta 15°C",
+      "airflow": "Flujo de aire: 180 m³/h",
+      "coverage": "Cobertura: hasta 25m²",
+      "noise": "Ruido: <35dB"
+    },
+    "power": {
+      "title": "Energía",
+      "solar": "Panel: 20W monocristalino",
+      "consumption": "Consumo: 15-18W",
+      "battery": "Batería: Li-ion 2000mAh",
+      "autonomy": "Autonomía: 6-8 horas"
+    },
+    "features": {
+      "title": "Características",
+      "installation": "Instalación: ventana estándar",
+      "maintenance": "Mantenimiento: mínimo",
+      "warranty": "Garantía: 3 años",
+      "lifespan": "Vida útil: 15+ años"
+    }
+  },
+  "Partners": {
+    "title": "Partners Comerciales",
+    "subtitle": "Únete a la revolución del enfriamiento sostenible. CoolMesh busca distribuidores, instaladores y socios estratégicos para llevar nuestra innovación a mercados globales.",
+    "opportunities": {
+      "distributors": {
+        "title": "Distribuidores Regionales", 
+        "description": "Buscan distribuidores exclusivos para diferentes regiones. Acceso a tecnología patentada, soporte técnico completo y márgenes atractivos en mercado en crecimiento."
+      },
+      "installers": {
+        "title": "Instaladores Certificados",
+        "description": "Programa de certificación para instaladores profesionales. Capacitación técnica, herramientas especializadas y respaldo de marca reconocida en climatización sostenible."
+      },
+      "investors": {
+        "title": "Inversores Estratégicos",
+        "description": "Oportunidades de inversión en tecnología disruptiva con patentes en proceso. Mercado global de climatización valorado en miles de millones."
+      },
+      "techPartners": {
+        "title": "Socios Tecnológicos", 
+        "description": "Colaboraciones con empresas de construcción, arquitectos y desarrolladores inmobiliarios para integrar CoolMesh en proyectos de gran escala."
+      }
+    },
+    "benefits": {
+      "title": "¿Por qué ser Partner de CoolMesh?",
+      "patentedTech": {
+        "title": "Tecnología Patentada",
+        "description": "Acceso exclusivo a innovación protegida por propiedad intelectual"
+      },
+      "growingMarket": {
+        "title": "Mercado en Crecimiento",
+        "description": "Climatización sostenible con demanda global creciente" 
+      },
+      "fullSupport": {
+        "title": "Soporte Completo",
+        "description": "Capacitación, marketing y respaldo técnico continuo"
+      }
+    },
+    "cta": {
+      "title": "¿Interesado en ser Partner?",
+      "description": "Contáctanos para conocer más sobre oportunidades de colaboración y cómo puedes formar parte del futuro de la climatización sostenible.",
+      "contact": "Contactar Ahora",
+      "email": "partners@coolmesh.com"
+    }
+  },
+  "Blog": {
+    "title": "Blog CoolMesh",
+    "subtitle": "Descubre los últimos avances en tecnología de enfriamiento sostenible, casos de éxito reales y guías técnicas de nuestros expertos.",
+    "categories": {
+      "technology": "🌡️ Tecnología",
+      "success": "📊 Casos de Éxito", 
+      "guides": "💡 Guías"
+    },
+    "featured": "Destacado",
+    "trending": "Tendencia",
+    "new": "Nuevo",
+    "readingTime": "min de lectura",
+    "readMore": "Leer más",
+    "readArticle": "Leer Artículo",
+    "allArticles": "Todos los Artículos",
+    "newsletter": {
+      "title": "¿Te gustaría recibir nuestros artículos?",
+      "description": "Suscríbete a nuestro newsletter y recibe las últimas novedades sobre tecnología de enfriamiento sostenible directamente en tu email.",
+      "subscribe": "Suscribirme Ahora"
+    },
+    "backToBlog": "Volver al Blog",
+    "shareArticle": "¿Te gustó este artículo?",
+    "shareDescription": "Compártelo con tu comunidad", 
+    "relatedPosts": "Artículos Relacionados",
+    "interestedInCoolMesh": "¿Interesado en CoolMesh?",
+    "joinRevolution": "Únete a la revolución del enfriamiento sostenible"
+  },
+  "Contact": {
+    "getInTouch": "Ponte en contacto",
+    "name": "Nombre",
+    "email": "Email", 
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sending": "Enviando...",
+    "success": "¡Mensaje enviado exitosamente!",
+    "error": "Error al enviar el mensaje"
+  },
+  "Newsletter": {
+    "title": "Mantente Actualizado",
+    "description": "Recibe las últimas noticias sobre CoolMesh y tecnología de enfriamiento sostenible",
+    "placeholder": "tu@email.com",
+    "subscribe": "Suscribirse",
+    "subscribing": "Suscribiendo...",
+    "success": "¡Suscrito exitosamente!",
+    "error": "Error al suscribirse"
+  },
+  "Preorder": {
+    "title": "Preordena tu CoolMesh",
+    "description": "Sé de los primeros en experimentar el futuro del enfriamiento sostenible",
+    "name": "Nombre completo",
+    "email": "Email",
+    "phone": "Teléfono",
+    "address": "Dirección",
+    "quantity": "Cantidad",
+    "submit": "Preordenar Ahora",
+    "submitting": "Procesando...",
+    "success": "¡Preorden realizada exitosamente!",
+    "error": "Error al procesar la preorden"
+  },
+  "forms": {
+    "preorder": {
+      "name": "Nombre",
+      "email": "Email",
+      "phone": "Teléfono (opcional)",
+      "city": "Ciudad",
+      "state": "Estado",
+      "country": "País",
+      "country_default": "México",
+      "notes": "Notas (ventana, clima, etc.)",
+      "variant_solar": "Solar (B)",
+      "variant_ac": "Enchufable (C)",
+      "submit": "Reservar",
+      "submitting": "Enviando…",
+      "success": "¡Gracias! Te contactaremos.",
+      "error": "Hubo un error. Intenta de nuevo."
+    },
+    "newsletter": {
+      "email": "Tu email",
+      "submit": "Quiero novedades",
+      "submitting": "Enviando…",
+      "success": "Listo. Gracias.",
+      "error": "Error. Intenta de nuevo."
+    },
+    "contact": {
+      "name": "Nombre",
+      "email": "Email",
+      "subject": "Asunto",
+      "message": "Mensaje",
+      "submit": "Enviar",
+      "submitting": "Enviando…",
+      "success": "Gracias por tu mensaje.",
+      "error": "Hubo un error. Intenta de nuevo."
+    }
+  },
+  "footer": {
+    "description": "Tecnología innovadora de enfriamiento solar para tu hogar. Aprovecha la energía solar para crear un ambiente fresco y confortable.",
+    "product": {
+      "title": "Producto",
+      "features": "Características",
+      "specifications": "Especificaciones",
+      "preorder": "Pre-ordenar"
+    },
+    "contact": {
+      "title": "Contacto",
+      "contact_us": "Contáctanos",
+      "support": "Soporte",
+      "location": "Puebla, México"
+    },
+    "copyright": "© 2024 CoolMesh. Todos los derechos reservados.",
+    "links": {
+      "privacy": "Política de Privacidad",
+      "terms": "Términos de Uso"
+    }
+  }
+}

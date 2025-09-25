@@ -1,0 +1,190 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="roomGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f5f5f4"/>
+      <stop offset="100%" style="stop-color:#e7e5e4"/>
+    </linearGradient>
+    <linearGradient id="sofaGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3f4f6"/>
+      <stop offset="100%" style="stop-color:#e5e7eb"/>
+    </linearGradient>
+    <linearGradient id="windowFrame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#f8fafc"/>
+    </linearGradient>
+    <pattern id="coolmeshPattern" patternUnits="userSpaceOnUse" width="8" height="8">
+      <rect width="8" height="8" fill="#f1f5f9"/>
+      <circle cx="4" cy="4" r="1" fill="#64748b"/>
+    </pattern>
+    <filter id="softShadow">
+      <dropShadow dx="2" dy="4" stdDeviation="8" flood-color="#000" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  
+  <!-- Room Background -->
+  <rect width="1200" height="800" fill="url(#roomGradient)"/>
+  
+  <!-- Wall -->
+  <rect x="0" y="0" width="1200" height="500" fill="#f5f5f4"/>
+  
+  <!-- Window Frame -->
+  <rect x="300" y="80" width="350" height="280" fill="url(#windowFrame)" stroke="#d1d5db" stroke-width="4" rx="12" filter="url(#softShadow)"/>
+  
+  <!-- Window Panes -->
+  <rect x="320" y="100" width="310" height="240" fill="#e0f2fe" stroke="#cbd5e1" stroke-width="2" rx="8"/>
+  
+  <!-- Window Divider -->
+  <line x1="475" y1="100" x2="475" y2="340" stroke="#cbd5e1" stroke-width="3"/>
+  <line x1="320" y1="220" x2="630" y2="220" stroke="#cbd5e1" stroke-width="3"/>
+  
+  <!-- CoolMesh Unit with curved Venturi design -->
+  <path d="M 340 140 Q 475 110 610 140 L 610 300 Q 475 330 340 300 Z" fill="url(#coolmeshPattern)" stroke="#374151" stroke-width="3"/>
+  
+  <!-- CoolMesh Center Channel -->
+  <ellipse cx="475" cy="220" rx="20" ry="80" fill="#3b82f6" opacity="0.4"/>
+  
+  <!-- Mesh Grid Pattern -->
+  <g stroke="#94a3b8" stroke-width="0.5" opacity="0.6">
+    <line x1="350" y1="150" x2="600" y2="150"/>
+    <line x1="350" y1="170" x2="600" y2="170"/>
+    <line x1="350" y1="190" x2="600" y2="190"/>
+    <line x1="350" y1="250" x2="600" y2="250"/>
+    <line x1="350" y1="270" x2="600" y2="270"/>
+    <line x1="350" y1="290" x2="600" y2="290"/>
+    <line x1="360" y1="140" x2="360" y2="300"/>
+    <line x1="400" y1="140" x2="400" y2="300"/>
+    <line x1="550" y1="140" x2="550" y2="300"/>
+    <line x1="590" y1="140" x2="590" y2="300"/>
+  </g>
+  
+  <!-- Airflow Arrows - Cool Breeze -->
+  <g stroke="#06b6d4" stroke-width="6" fill="#06b6d4" opacity="0.8">
+    <!-- Top arrow -->
+    <path d="M 680 160 L 800 140" stroke-linecap="round"/>
+    <path d="M 780 130 L 800 140 M 780 150 L 800 140" stroke-linecap="round"/>
+    
+    <!-- Middle arrows -->
+    <path d="M 680 200 L 820 180" stroke-linecap="round"/>
+    <path d="M 800 170 L 820 180 M 800 190 L 820 180" stroke-linecap="round"/>
+    
+    <path d="M 680 240 L 840 220" stroke-linecap="round"/>
+    <path d="M 820 210 L 840 220 M 820 230 L 840 220" stroke-linecap="round"/>
+    
+    <!-- Bottom arrow -->
+    <path d="M 680 280 L 800 260" stroke-linecap="round"/>
+    <path d="M 780 250 L 800 260 M 780 270 L 800 260" stroke-linecap="round"/>
+  </g>
+  
+  <!-- Sofa -->
+  <ellipse cx="600" cy="650" rx="450" ry="100" fill="url(#sofaGradient)" filter="url(#softShadow)"/>
+  <rect x="200" y="580" width="800" height="120" fill="url(#sofaGradient)" rx="60" filter="url(#softShadow)"/>
+  
+  <!-- Sofa Back -->
+  <rect x="220" y="520" width="760" height="80" fill="#e5e7eb" rx="40" filter="url(#softShadow)"/>
+  
+  <!-- Family Members -->
+  <!-- Mother (left) -->
+  <g>
+    <!-- Head -->
+    <circle cx="350" cy="460" r="35" fill="#fdbcb4"/>
+    <!-- Hair -->
+    <path d="M 320 440 Q 350 420 380 440 Q 380 480 350 490 Q 320 480 320 440" fill="#8b4513"/>
+    <!-- Body -->
+    <rect x="320" y="490" width="60" height="80" fill="#f3f4f6" rx="30"/>
+    <!-- Arms -->
+    <ellipse cx="300" cy="520" rx="15" ry="35" fill="#fdbcb4"/>
+    <ellipse cx="400" cy="520" rx="15" ry="35" fill="#fdbcb4"/>
+  </g>
+  
+  <!-- Father (right) -->
+  <g>
+    <!-- Head -->
+    <circle cx="750" cy="460" r="35" fill="#fdbcb4"/>
+    <!-- Hair -->
+    <path d="M 725 440 Q 750 425 775 440 Q 775 470 750 480 Q 725 470 725 440" fill="#4a5568"/>
+    <!-- Body -->
+    <rect x="720" y="490" width="60" height="80" fill="#4a5568" rx="30"/>
+    <!-- Arms -->
+    <ellipse cx="700" cy="520" rx="15" ry="35" fill="#fdbcb4"/>
+    <ellipse cx="800" cy="520" rx="15" ry="35" fill="#fdbcb4"/>
+  </g>
+  
+  <!-- Boy (center-left) -->
+  <g>
+    <!-- Head -->
+    <circle cx="480" cy="480" r="28" fill="#fdbcb4"/>
+    <!-- Hair -->
+    <path d="M 455 465 Q 480 450 505 465 Q 505 490 480 500 Q 455 490 455 465" fill="#d2691e"/>
+    <!-- Body -->
+    <rect x="460" y="500" width="40" height="60" fill="#fef3c7" rx="20"/>
+    <!-- Arms -->
+    <ellipse cx="445" cy="520" rx="12" ry="25" fill="#fdbcb4"/>
+    <ellipse cx="515" cy="520" rx="12" ry="25" fill="#fdbcb4"/>
+  </g>
+  
+  <!-- Girl (center-right) -->
+  <g>
+    <!-- Head -->
+    <circle cx="620" cy="480" r="28" fill="#fdbcb4"/>
+    <!-- Hair -->
+    <path d="M 595 465 Q 620 450 645 465 Q 645 490 620 500 Q 595 490 595 465" fill="#daa520"/>
+    <!-- Body -->
+    <rect x="600" y="500" width="40" height="60" fill="#fce7f3" rx="20"/>
+    <!-- Arms -->
+    <ellipse cx="585" cy="520" rx="12" ry="25" fill="#fdbcb4"/>
+    <ellipse cx="655" cy="520" rx="12" ry="25" fill="#fdbcb4"/>
+  </g>
+  
+  <!-- Smiling faces -->
+  <g stroke="#2d3748" stroke-width="2" fill="none">
+    <!-- Mother smile -->
+    <path d="M 335 475 Q 350 485 365 475"/>
+    <circle cx="340" cy="465" r="2" fill="#2d3748"/>
+    <circle cx="360" cy="465" r="2" fill="#2d3748"/>
+    
+    <!-- Father smile -->
+    <path d="M 735 475 Q 750 485 765 475"/>
+    <circle cx="740" cy="465" r="2" fill="#2d3748"/>
+    <circle cx="760" cy="465" r="2" fill="#2d3748"/>
+    
+    <!-- Boy smile -->
+    <path d="M 468 490 Q 480 498 492 490"/>
+    <circle cx="472" cy="483" r="1.5" fill="#2d3748"/>
+    <circle cx="488" cy="483" r="1.5" fill="#2d3748"/>
+    
+    <!-- Girl smile -->
+    <path d="M 608 490 Q 620 498 632 490"/>
+    <circle cx="612" cy="483" r="1.5" fill="#2d3748"/>
+    <circle cx="628" cy="483" r="1.5" fill="#2d3748"/>
+  </g>
+  
+  <!-- Outside scenery through window -->
+  <rect x="320" y="100" width="150" height="115" fill="#dcfce7"/>
+  <rect x="475" y="100" width="155" height="115" fill="#dcfce7"/>
+  
+  <!-- Trees outside -->
+  <g fill="#16a34a" opacity="0.7">
+    <ellipse cx="380" cy="150" rx="25" ry="35"/>
+    <ellipse cx="420" cy="160" rx="20" ry="30"/>
+    <ellipse cx="520" cy="155" rx="30" ry="40"/>
+    <ellipse cx="570" cy="165" rx="25" ry="35"/>
+  </g>
+  
+  <!-- Tree trunks -->
+  <g fill="#92400e">
+    <rect x="375" y="180" width="10" height="25"/>
+    <rect x="415" y="185" width="8" height="20"/>
+    <rect x="515" y="185" width="10" height="25"/>
+    <rect x="565" y="190" width="8" height="20"/>
+  </g>
+  
+  <!-- Comfort indicators -->
+  <rect x="50" y="50" width="150" height="40" fill="white" stroke="#06b6d4" stroke-width="2" rx="20" filter="url(#softShadow)"/>
+  <text x="125" y="75" font-family="Arial, sans-serif" font-size="16" fill="#06b6d4" font-weight="bold" text-anchor="middle">Aire Fresco</text>
+  
+  <rect x="900" y="350" width="120" height="35" fill="white" stroke="#10b981" stroke-width="2" rx="17" filter="url(#softShadow)"/>
+  <text x="960" y="372" font-family="Arial, sans-serif" font-size="14" fill="#10b981" font-weight="bold" text-anchor="middle">24°C</text>
+  
+  <!-- CoolMesh Brand -->
+  <text x="475" y="400" font-family="Arial, sans-serif" font-size="14" fill="#374151" font-weight="bold" text-anchor="middle">CoolMesh</text>
+</svg>
